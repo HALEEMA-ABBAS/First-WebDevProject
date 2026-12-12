@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+</head>
+<body>
+    <header>
+        <nav>
+    <a href = "index.html" class="logo"><strong>HALEEMA'S LITTTLE CORNER</strong></a>
+    <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="pairings.html">Pairings</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="book.html" class="book-btn">Book a table</a>
+    </nav>
+  </header>
+   <main>
+  <section class="book">
+    <h2>Book A Table</h2>
+    <p>Tell us when you are coming and we will keep a seat.</p>
+  </section>
+    <section class="visit">
+   <div class="visit-info">
+        <h2>Come sit with us</h2>
+        <p>12 Garden Road, Lahore</p>
+        <p>Open every day, 8 AM to 11 PM</p>
+        <p>0300-0000000</p>
+      </div>
+  
+    <form onsubmit="return checkForm(event)" class="booking">
+        <h2>Reserve a Table</h2>
+        <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g. Ali Khan">
+            <br>
+            <label for="date">Date:</label>
+            <input type="date" id="date">
+            <br>
+            <label for="guests">Guests</label>
+            <select id="guests">
+                <option>1 to 2</option>
+                <option>3 to 5</option>
+                <option>5 or more</option>
+            </select>
+            <br>
+
+            <label for="input">Anything we should know</label>
+            <textarea rows="3" placeholder="Birthday,Window seat etc"></textarea>
+            <br>
+            <button  type="submit" class="btn">Reserve</button>
+            <p id="result"></p>
+        </form>
+        </section>
+        </main>
+  
+
+   <footer>
+    <p>&copy; 2026 HALEEMA DHABA CAFE; Co. Built with HTML and CSS by <i>haleema abbas</i></p>
+    <p class="links">
+      <a href="index.html">Home</a> |
+      <a href="menu.html">Menu</a> |
+      <a href="pairings.html">Pairings</a> |
+     <a href="reviews.html">Reviews</a> |
+      <a href="book.html">Book a table</a>
+    </p>
+  </footer>
+
+  <script>
+
+    function checkForm(event) {
+      event.preventDefault();
+     let name = document.getElementById("name").value;
+    let date = document.getElementById("date").value;
+    let guests = document.getElementById("guests").value;
+
+    if (name == "" || date == "" || guests== "") {
+        document.getElementById("result").textContent = "Please fill in all the required details!";
+    }
+    else {
+        document.getElementById("result").textContent = "Your spot has been booked!";
+    }
+}
+  </script>
+</body>
+</html>

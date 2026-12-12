@@ -1,0 +1,271 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+  body {
+  font-family: Arial, sans-serif;
+  background-color:rgb(2, 55, 28);
+  margin: 0;
+  padding-top: 60px;
+
+}
+
+header{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6%;
+  background-color: rgb(2, 55, 28);
+  border-bottom: 4px solid orange;
+  width: 100%;
+  box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.logo {
+  color: orange;
+  font-size: 24px;
+  text-decoration: none;
+  font-family: Georgia,Times, serif;
+}
+
+nav a {
+  color: oldlace;
+  text-decoration: none;
+  margin-left: 24px;
+  font-family:Georgia, serif;
+}
+nav a.active {
+  color: orange;
+  border-bottom: 3px solid orange;
+  font-family:Georgia, serif;
+}
+
+nav a.book-btn {
+  background-color: orange;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-family:Georgia, serif;
+}
+.pairings{
+       background: linear-gradient(135deg, seagreen, darkgreen);
+       color: white;
+       font-family:Georgia, serif;
+       font-size:25px;
+       justify-content: center;
+       text-align: center;
+       padding: 50px;
+       border-bottom: 5px solid orange;
+}
+
+.combos{
+    color:black;
+    color:#F6E7CC;
+    padding: 60px 50px;
+    font-family: Georgia, Times, serif;
+    
+
+}
+.combos h2{
+  text-align: center;
+  font-family: Georgia,Times, serif;
+  color:oldlace;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.cards{
+  gap: 27px;
+  display: flex;
+  justify-content: center;
+}
+.card {
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+}
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+  color: dimgray;
+}
+
+.one-forty {
+   background-color: mistyrose; 
+   border: 4px solid crimson;
+    box-shadow: 8px 8px 0 crimson;
+    font-family:Georgia, Times, serif;
+    color:#4A1C24;
+   }
+.four-hundred {
+   background-color: aliceblue; 
+   border: 4px solid royalblue; 
+   box-shadow: 8px 8px 0 royalblue;
+   font-family:Georgia, Times, serif;
+   color:darkblue;
+  }
+.two-sixty { background-color: lavender; 
+  border: 6px solid mediumpurple;
+  box-shadow: 8px 8px 0 mediumpurple;
+  font-family:Georgia, Times, serif;
+  color:purple;
+ }
+
+.order{
+    background-color:rgb(2, 55, 28);
+    color:orangered;
+    border: 1px solid rgb(2, 55, 28);
+    font-size:medium;
+    font-family:Georgia, Times, serif;
+    padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+.card:hover, .pair:hover {
+  transform: scale(0.95);
+}
+
+footer {
+  background-color: black;
+  color: silver;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+
+.links a {
+  color: orange;
+  text-decoration: none;
+}
+
+
+.winter-banner {
+  background-color: rgb(2, 55, 28);
+  color:oldlace;
+  text-align: center;
+  padding: 12px;
+  font-family: Georgia, serif;
+}
+
+.today {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  border: 3px solid rgb(2, 55, 28);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.today-icon {
+  font-size: 50px;
+}
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+}
+.new-price {
+  font-size: 22px;
+  color: green;
+}
+
+.meter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.bar {
+  width: 120px;
+  height: 8px;
+  background-color: white;
+  border-radius: 5px;
+}
+.fill {
+  height: 8px;
+  border-radius: 5px;
+  background-color: orange;
+}
+
+.save {
+  color: green;
+  font-weight: bold;
+}
+
+
+.dunk {
+  background-color:rgb(2, 55, 28);
+  text-align: center;
+  padding: 40px;
+  font-family: Georgia, serif;
+  color:oldlace;
+}
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.step1,.step2,.step3 {
+  width: 200px;
+  border-radius: 12px;
+  padding: 20px;
+}
+.step1{
+  background-color:mistyrose;
+  border: 2px solid crimson;
+  color:#4A1C24;
+}
+.step2{
+  background-color:aliceblue;
+  border: 2px solid royalblue;
+  color:darkblue;
+}
+.step3{
+  background-color:lavender;
+  border: 2px solid mediumpurple;
+  color:purple;
+}
+.num {
+  font-size: 24px;
+  color: rgb(118, 15, 15);
+}
+.today {
+  background-color:#F6E7CC;
+  color:#4A1C24;
+}
+.step {
+  background-color: #F6E7CC;
+}
+.bar {
+  background-color: #F6E7CC;
+}
+/* ===== MOBILE ===== */
+img, video, iframe { max-width: 100%; }
+
+@media (max-width: 768px) {
+  body { padding-top: 0; }
+  header, .site-header { position: static; }
+  header { flex-direction: column; gap: 12px; padding: 12px 16px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 16px; }
+  nav a { margin-left: 0; }
+
+  .pairings, .combos, .dunk { padding: 30px 16px; }
+  .cards, .steps { flex-direction: column; align-items: center; }
+  .card, .step1, .step2, .step3 { width: 100%; max-width: 340px; }
+  .today { flex-direction: column; text-align: center; }
+  .meter { flex-wrap: wrap; justify-content: center; }
+}

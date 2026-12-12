@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+     <header>
+        <nav>
+    <a href = "index.html" class="logo"><strong>HALEEMA'S LITTTLE CORNER</strong></a>
+    <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="pairings.html">Pairings</a>
+      <a href="reviews.html" class="active">Reviews</a>
+      <a href="book.html" class="book-btn"><b>Book a table</b></a>
+    </nav>
+  </header>
+  <main>
+    <section class="purple">
+        <h2>Reviews</h2>
+        <p>king words from our regulars.</p>
+    </section>
+     <section class="summary">
+  <div class="score">
+    <h2>4.8</h2>
+    <p class="big-stars">★★★★★</p>
+    <p>from 120 reviews</p>
+  </div>
+
+  <div class="breakdown">
+    <div class="row">
+      <span>5★</span>
+      <div class="track"><div class="line" style="width: 82%;"></div></div>
+      <span>82%</span>
+    </div>
+    <div class="row">
+      <span>4★</span>
+      <div class="track"><div class="line" style="width: 12%;"></div></div>
+      <span>12%</span>
+    </div>
+    <div class="row">
+      <span>3★</span>
+      <div class="track"><div class="line" style="width: 4%;"></div></div>
+      <span>4%</span>
+    </div>
+    <div class="row">
+      <span>2★</span>
+      <div class="track"><div class="line" style="width: 2%;"></div></div>
+      <span>2%</span>
+    </div>
+  </div>
+</section>
+
+    <section class="light">
+        <h2>What people say</h2>
+        <div class="cards">
+            <span class="red">
+                <h1>“</h1>
+                <b>I came for one cup of <mark>chai</mark> and stayed for three hours.</b>
+                <div class="avatar0">R</div>
+                <p>Rimsha, university student</p>
+            </span>
+            <span class="yellow">
+                <h1>“</h1>
+                <b>The <mark>jam biscuits</mark> taste like my grandmother's kitchen.</b>
+                <div class="avatar1">H</div>
+                <p>Hamza, regular since 2024</p>
+            </span>
+
+            <span class="green">
+                <h1>“</h1>
+                <b>Best place for a <mark>rainy day</mark>. Warm, quiet and smells amazing.</b>
+                <div class="avatar2">S</div>
+                <p>Sara, freelance designer</p>
+            </span>
+            </div>
+            <div class="cards">
+            <span class="blue">
+                <h1>“</h1>
+                <b>I loved the <mark>karak chai</mark>.felt very energetic after having it.</b>
+                <div class="avatar3">M</div>
+                <p>Mahnoor, university student</p>
+            </span>
+
+        <span class="pink">
+            <h1>“</h1>
+            <b><mark>cookies</mark> are the must.Also the iced latte felt too good.Definately come again.</b>
+            <div class="avatar4">M</div>
+            <p>Minahil, hostel student.</p>
+        </span>
+
+        <span class="purple1">
+            <h1>“</h1>
+            <b>The <mark>coffee</mark> spot is so aesthetic and peaceful.I can Definately sit there for so long.</b>
+            <div class="avatar5">Z</div>
+            <p>Zainab, DS student</p>
+        </span>
+        </div>
+    </section>
+
+  <section class="review-form">
+  <h2>Leave a review</h2>
+
+  <input type="text" id="text" placeholder="Your name">
+  <textarea rows="4" id="text1" placeholder="What did you order and how was it?"></textarea>
+
+  <div class="rating">
+    <input type="radio" id="star5" name="rating"><label for="star5">★</label>
+    <input type="radio" id="star4" name="rating"><label for="star4">★</label>
+    <input type="radio" id="star3" name="rating"><label for="star3">★</label>
+    <input type="radio" id="star2" name="rating"><label for="star2">★</label>
+    <input type="radio" id="star1" name="rating"><label for="star1">★</label>
+  </div>
+
+  <button onclick="showMsg()">Send review</button>
+  <p id="result"></p>
+</section>
+</div>
+</main>
+  <footer>
+    <p>&copy; 2026 HALEEMA DHABA CAFE; Co. Built with HTML and CSS by <i>haleema abbas</i></p>
+    <p class="links">
+      <a href="index.html">Home</a> |
+      <a href="menu.html">Menu</a> |
+      <a href="pairings.html">Pairings</a> |
+     <a href="reviews.html">Reviews</a> |
+      <a href="book.html">Book a table</a> 
+    </p>
+  </footer>
+
+  <script>
+    function showMsg(){
+      let a = document.getElementById("text").value;
+      let b = document.getElementById("text1").value;
+      if(a = "" || b == ""){
+        document.getElementById("result").textContent = "Kindly share your review with us!"
+      }
+      else{
+            document.getElementById("result").textContent= "Thanks!Your review has been saved."
+      }
+    }
+  </script>
+</body>
+</html>

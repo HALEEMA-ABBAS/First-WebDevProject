@@ -1,0 +1,362 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6%;
+  background-color: rgb(2, 55, 28);
+  border-bottom: 4px solid orange;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+main{
+  background-color:rgb(249, 230, 249);
+}
+body{
+  padding-top: 60px;
+}
+nav a {
+  color: oldlace;
+  text-decoration: none;
+  margin-left: 24px;
+  font-family:Georgia, serif;
+}
+nav a.active {
+  color: orange;
+  border-bottom: 3px solid orange;
+  font-family:Georgia, serif;
+}
+.logo {
+  color: orange;
+  font-size: 24px;
+  font-family: Georgia,Times, serif;
+  text-decoration: none;
+}
+
+
+nav a.book-btn {
+  background-color: orange;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-family:Georgia, serif;
+}
+
+.purple{
+    background: linear-gradient(135deg, #744BBF, #46277F);
+    border-bottom: 4px solid orange;
+    padding: 10px 30px;
+}
+
+.purple h2, .purple p{
+    color: oldlace;
+    font-family: Georgia, Times, serif;
+    text-align: center;
+    padding: 10px 30px;
+}
+
+.purple h2{
+    font-size: 38px;
+
+}
+
+.light{
+    background-color:rgb(249, 230, 249);
+    padding: 100px 100px;
+}
+.light h2{
+    text-align: center;
+    font-family: Georgia, Times, serif;
+    font-size: 38px;
+     margin-bottom: 50px;
+}
+.cards{
+    display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+.cards b{
+    display: block;
+  margin-bottom: 12px;
+}
+.red{
+    border-left: 4px solid red;
+    background-color:white;
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+
+.yellow{
+    border-left: 4px solid orange;
+    background-color:rgb(246, 218, 166);
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+.yellow p, .red p, .green p, .pink p, .purple1 p, .blue p{
+    color: grey;
+    font-style: 10px;
+    font-family: Georgia, serif;
+}
+.green{
+     border-left: 4px solid green;
+    background-color:rgb(189, 236, 189);
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+.blue{
+     border-left: 4px solid blue;
+    background-color:rgb(202, 202, 237);
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+.pink{
+     border-left: 4px solid rgb(203, 78, 99);
+    background-color:pink;
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+.purple1{
+     border-left: 4px solid purple;
+    background-color:rgb(205, 146, 205);
+    border-radius: 4px;
+    padding: 20px 20px;
+}
+
+footer {
+  background-color: black;
+  color: silver;
+  text-align: center;
+  padding: 20px;
+}
+
+.links a {
+  color: orange;
+  text-decoration: none;
+}
+
+b{
+    font-family: Georgia, serif;
+}
+.red h1{
+  color:rgb(169, 12, 12);
+}
+.yellow h1{
+  color: rgb(171, 171, 10);
+}
+.purple1 h1{
+  color: rgb(114, 11, 114);
+}
+.blue h1{
+  color: rgb(9, 9, 93);
+}
+.pink h1{
+  color:rgb(222, 77, 101);
+}
+.green h1{
+  color:rgba(0, 128, 0, 0.644);
+}
+.rating {
+    direction: rtl;
+    display: inline-block;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 40px;
+    color: gray;
+    cursor: pointer;
+}
+
+.rating {
+    direction: rtl;
+    display: inline-block;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 40px;
+    color: gray;
+    cursor: pointer;
+}
+
+.rating label:hover,
+.rating {
+    display: inline-block;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 40px;
+    color: gray;
+    cursor: pointer;
+}
+
+.rating label:hover,.rating label:hover ~ label,
+.rating input:checked ~ label {
+    color: gold;
+}
+.rating{
+  background-color:rgb(249, 230, 249);
+}
+.rating h3{
+  text-align: center;
+  font-family:Georgia, Times, serif;
+  color:purple;
+  font-weight: bold;
+  font-size: 30px;;
+}
+.rating input {
+    align-items: center;
+}
+.rating{
+  display: flex;
+  flex-direction: row-reverse; 
+  justify-content: center;
+  gap: 5px;
+}
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: #fde8c8;
+  border: 3px solid rgb(2, 55, 28);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  width: 70%;
+}
+.score {
+  text-align: center;
+}
+.score h2 {
+  font-size: 45px;
+  color: rgb(2, 55, 28);
+}
+.big-stars {
+  color: orange;
+  font-size: 22px;
+}
+.breakdown {
+  flex: 1;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.track {
+  flex: 1;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+}
+.line {
+  height: 8px;
+  background-color: orange;
+  border-radius: 5px;
+}
+
+.review-form {
+  background-color: #efe7f7;
+  text-align: center;
+  padding: 40px;
+}
+.review-form input[type="text"],
+.review-form textarea {
+  display: block;
+  width: 60%;
+  margin: 10px auto;
+  padding: 10px;
+  border: 2px solid purple;
+  border-radius: 8px;
+  font-family: Georgia, serif;
+}
+.review-form button {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.avatar0,.avatar1,.avatar2,.avatar3,.avatar4, .avatar5 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;      
+  background: orange;      
+  color: white;
+  display: flex;
+  align-items: center;     
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+.avatar0{
+  background:red;
+}
+.avatar1{
+  background:orange;
+}
+.avatar2{
+  background:green;
+}
+.avatar3{
+  background:blue;
+}
+.avatar4{
+  background:white;
+  color:red;
+}
+.avatar5{
+  background:purple;
+}
+
+/* ===== MOBILE ===== */
+img, video, iframe { max-width: 100%; }
+
+@media (max-width: 768px) {
+  body { padding-top: 0; }
+  header, .site-header { position: static; }
+  header { flex-direction: column; gap: 12px; padding: 12px 16px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 16px; }
+  nav a { margin-left: 0; }
+
+  .purple { padding: 10px 16px; }
+  .purple h2, .purple p { padding: 8px 0; }
+  .purple h2, .light h2 { font-size: 28px; }
+  .light { padding: 40px 16px; }
+  .light h2 { margin-bottom: 24px; }
+  .cards { flex-direction: column; align-items: stretch; }
+  .summary { flex-direction: column; width: 92%; gap: 16px; padding: 18px; }
+  .breakdown { flex: none; width: 100%; }
+  .review-form { padding: 30px 16px; }
+  .review-form input[type="text"], .review-form textarea { width: 100%; }
+}

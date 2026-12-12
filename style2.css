@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+   padding-top: 60px;
+}
+
+header{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6%;
+  background-color: rgb(2, 55, 28);
+  border-bottom: 4px solid orange;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.logo {
+  color: orange;
+  font-size: 24px;
+  font-family: Georgia,Times, serif;
+  text-decoration: none;
+}
+nav a {
+  color: oldlace;
+  text-decoration: none;
+  margin-left: 24px;
+  font-family:Georgia, serif;
+}
+nav a.active {
+  color: orange;
+  border-bottom: 3px solid orange;
+  font-family:Georgia, serif;
+}
+
+
+nav a.book-btn {
+  background-color: orange;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-family:Georgia, serif;
+}
+
+.book{
+    color:white;
+    font-family:Georgia, Times, serif;
+    border-bottom: 4px solid orange;
+    background: linear-gradient(135deg, seagreen, darkgreen);
+    padding: 56px 6%;
+    border-bottom: 5px solid orange;
+}
+
+.book h2,.book p{
+    text-align:center;
+}
+
+
+.visit {
+  display: flex;
+  gap: 40px;
+  padding: 60px 6%;
+  background-color:rgb(2, 55, 28);
+  color: oldlace;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.visit-info,
+.booking {
+  flex: 1;
+  color:white;
+  font-family: Georgia, Times, serif;
+}
+
+.visit-info h2 {
+  font-size: 38px;
+}
+
+.visit-info p {
+  margin-top: 8px;
+  font-size: 18px;
+}
+.booking {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 30px;
+  background-color: cornsilk;
+  color: black;
+  border: 4px solid orange;
+  border-radius: 14px;
+}
+
+.booking label {
+  font-weight: bold;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+  padding: 10px;
+  border: 2px solid tan;
+  border-radius: 8px;
+  font: inherit;
+  background-color: white;
+}
+.btn {
+  margin-top: 10px;
+  padding: 12px;
+  background-color:rgb(2, 55, 28);
+  color: orange;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn :hover{
+    transition: 2s ease;
+    background-color: olivedrab;
+}
+footer {
+  background-color: black;
+  color: silver;
+  text-align: center;
+  padding: 20px;
+}
+
+.links a {
+  color: orange;
+  text-decoration: none;
+}
+
+/* ===== MOBILE ===== */
+img, video, iframe { max-width: 100%; }
+
+@media (max-width: 768px) {
+  body { padding-top: 0; }
+  header, .site-header { position: static; }
+  header { flex-direction: column; gap: 12px; padding: 12px 16px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 16px; }
+  nav a { margin-left: 0; }
+
+  .book { padding: 30px 16px; }
+  .visit { flex-direction: column; align-items: stretch; gap: 24px; padding: 30px 16px; }
+  .visit-info, .booking { flex: none; width: 100%; }
+  .visit-info h2 { font-size: 28px; }
+  .booking { padding: 20px 16px; }
+  .booking input, .booking select, .booking textarea { width: 100%; }
+}
